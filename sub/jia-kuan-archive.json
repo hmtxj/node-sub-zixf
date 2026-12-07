@@ -16,11 +16,11 @@
     "tcp_ms": 18,
     "tls_ms": null,
     "firstSeen": "2026-11-21T18:41:23.525Z",
-    "lastSeen": "2026-12-06T23:52:02.098Z",
-    "lastAlive": "2026-12-06T23:52:02.098Z",
+    "lastSeen": "2026-12-07T05:53:25.136Z",
+    "lastAlive": "2026-12-07T05:53:25.136Z",
     "dead": false,
     "deadCount": 0,
-    "lastChecked": "2026-12-06T23:51:59.086Z"
+    "lastChecked": "2026-12-07T05:53:22.119Z"
   },
   {
     "key": "trojan|183.236.51.8|10819",
@@ -39,11 +39,11 @@
     "tcp_ms": 23,
     "tls_ms": null,
     "firstSeen": "2026-11-21T18:41:23.525Z",
-    "lastSeen": "2026-12-06T23:52:02.098Z",
-    "lastAlive": "2026-12-06T23:52:02.098Z",
+    "lastSeen": "2026-12-07T05:53:25.136Z",
+    "lastAlive": "2026-12-07T05:53:25.136Z",
     "dead": false,
     "deadCount": 0,
-    "lastChecked": "2026-12-06T23:51:59.086Z"
+    "lastChecked": "2026-12-07T05:53:22.119Z"
   },
   {
     "key": "vmess|36.133.78.37|50013",
@@ -62,11 +62,11 @@
     "tcp_ms": 16,
     "tls_ms": null,
     "firstSeen": "2026-11-21T18:41:23.525Z",
-    "lastSeen": "2026-12-06T23:52:02.098Z",
-    "lastAlive": "2026-12-06T23:52:02.098Z",
+    "lastSeen": "2026-12-07T05:53:25.136Z",
+    "lastAlive": "2026-12-07T05:53:25.136Z",
     "dead": false,
     "deadCount": 0,
-    "lastChecked": "2026-12-06T23:51:59.086Z"
+    "lastChecked": "2026-12-07T05:53:22.119Z"
   },
   {
     "key": "vmess|36.133.78.37|50017",
@@ -85,11 +85,11 @@
     "tcp_ms": 23,
     "tls_ms": null,
     "firstSeen": "2026-11-21T18:41:23.525Z",
-    "lastSeen": "2026-12-06T23:52:02.098Z",
-    "lastAlive": "2026-12-06T23:52:02.098Z",
+    "lastSeen": "2026-12-07T05:53:25.136Z",
+    "lastAlive": "2026-12-07T05:53:25.136Z",
     "dead": false,
     "deadCount": 0,
-    "lastChecked": "2026-12-06T23:51:59.086Z"
+    "lastChecked": "2026-12-07T05:53:22.119Z"
   },
   {
     "key": "vmess|112.132.215.108|50002",
@@ -105,11 +105,11 @@
     "score": null,
     "risk": null,
     "proxycheckType": "Residential",
-    "tcp_ms": 217,
+    "tcp_ms": 2234,
     "tls_ms": null,
     "firstSeen": "2026-11-22T23:09:13.473Z",
-    "lastSeen": "2026-12-06T23:52:02.098Z",
-    "lastAlive": "2026-12-06T23:52:02.098Z",
+    "lastSeen": "2026-12-07T05:53:25.136Z",
+    "lastAlive": "2026-12-07T05:53:25.136Z",
     "dead": false,
     "deadCount": 0,
     "lastChecked": "2026-12-05T23:46:00.934Z"
@@ -128,11 +128,11 @@
     "score": null,
     "risk": null,
     "proxycheckType": "Residential",
-    "tcp_ms": 159,
-    "tls_ms": 361,
+    "tcp_ms": 164,
+    "tls_ms": 338,
     "firstSeen": "2026-11-25T01:52:12.273Z",
-    "lastSeen": "2026-12-06T23:52:02.098Z",
-    "lastAlive": "2026-12-06T23:52:02.098Z",
+    "lastSeen": "2026-12-07T05:53:25.136Z",
+    "lastAlive": "2026-12-07T05:53:25.136Z",
     "dead": false,
     "deadCount": 0,
     "lastChecked": "2026-11-28T00:59:32.766Z"
@@ -151,11 +151,11 @@
     "score": null,
     "risk": null,
     "proxycheckType": "Residential",
-    "tcp_ms": 151,
-    "tls_ms": 341,
+    "tcp_ms": 152,
+    "tls_ms": 347,
     "firstSeen": "2026-12-05T00:34:21.562Z",
-    "lastSeen": "2026-12-06T23:52:02.098Z",
-    "lastAlive": "2026-12-06T23:52:02.098Z",
+    "lastSeen": "2026-12-07T05:53:25.136Z",
+    "lastAlive": "2026-12-07T05:53:25.136Z",
     "dead": false,
     "deadCount": 0
   },
@@ -176,11 +176,11 @@
     "tcp_ms": 17,
     "tls_ms": null,
     "firstSeen": "2026-11-21T18:41:23.525Z",
-    "lastSeen": "2026-12-06T23:52:02.098Z",
-    "lastAlive": "2026-12-06T23:52:02.098Z",
+    "lastSeen": "2026-12-07T05:53:25.136Z",
+    "lastAlive": "2026-12-07T05:53:25.136Z",
     "dead": false,
     "deadCount": 0,
-    "lastChecked": "2026-12-06T23:51:59.086Z"
+    "lastChecked": "2026-12-07T05:53:22.119Z"
   },
   {
     "key": "ss|211.178.105.134|6123",
@@ -188,8 +188,8 @@
     "host": "211.178.105.134",
     "port": 6123,
     "ip": "211.178.105.134",
-    "uri": "ss://YWVzLTI1Ni1jZmI6cXdlclJFV1FAQA==@211.178.105.134:6123#%E9%9F%A9%E5%9B%BD-%E5%AE%B6%E5%AE%BD-003",
-    "remark": "韩国-家宽-003",
+    "uri": "ss://YWVzLTI1Ni1jZmI6cXdlclJFV1FAQA==@211.178.105.134:6123#%E9%9F%A9%E5%9B%BD-%E5%AE%B6%E5%AE%BD-004",
+    "remark": "韩国-家宽-004",
     "country": "KR",
     "org": "AS9318 SK Broadband Co Ltd",
     "asn": "AS9318 SK Broadband Co Ltd",
@@ -199,11 +199,11 @@
     "tcp_ms": 182,
     "tls_ms": null,
     "firstSeen": "2026-11-21T18:41:23.525Z",
-    "lastSeen": "2026-12-06T23:52:02.098Z",
-    "lastAlive": "2026-12-06T23:52:02.098Z",
+    "lastSeen": "2026-12-07T05:53:25.136Z",
+    "lastAlive": "2026-12-07T05:53:25.136Z",
     "dead": false,
     "deadCount": 0,
-    "lastChecked": "2026-12-06T23:51:59.086Z"
+    "lastChecked": "2026-12-07T05:53:22.119Z"
   },
   {
     "key": "vless|112.169.175.199|31157",
@@ -222,11 +222,11 @@
     "tcp_ms": 21,
     "tls_ms": null,
     "firstSeen": "2026-11-21T18:41:23.525Z",
-    "lastSeen": "2026-12-06T23:52:02.098Z",
-    "lastAlive": "2026-12-06T23:52:02.098Z",
+    "lastSeen": "2026-12-07T05:53:25.136Z",
+    "lastAlive": "2026-12-07T05:53:25.136Z",
     "dead": false,
     "deadCount": 0,
-    "lastChecked": "2026-12-06T23:51:59.086Z"
+    "lastChecked": "2026-12-07T05:53:22.119Z"
   },
   {
     "key": "ss|115.161.136.145|10099",
@@ -242,13 +242,35 @@
     "score": null,
     "risk": null,
     "proxycheckType": "Residential",
-    "tcp_ms": 156,
+    "tcp_ms": 138,
     "tls_ms": null,
     "firstSeen": "2026-11-22T04:46:48.108Z",
-    "lastSeen": "2026-12-06T23:52:02.098Z",
-    "lastAlive": "2026-12-06T23:52:02.098Z",
+    "lastSeen": "2026-12-07T05:53:25.136Z",
+    "lastAlive": "2026-12-07T05:53:25.136Z",
     "dead": false,
     "deadCount": 0,
     "lastChecked": "2026-12-06T15:06:51.817Z"
+  },
+  {
+    "key": "trojan|123.111.169.70|443",
+    "protocol": "trojan",
+    "host": "123.111.169.70",
+    "port": 443,
+    "ip": "123.111.169.70",
+    "uri": "trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@123.111.169.70:443?allowInsecure=0&sni=uuu-2-8uuu.ccc3cosmo.top&ws=1&wspath=%2Fimages#%E9%9F%A9%E5%9B%BD-%E5%AE%B6%E5%AE%BD-003",
+    "remark": "韩国-家宽-003",
+    "country": "KR",
+    "org": "AS9318 SK Broadband Co Ltd",
+    "asn": "AS9318 SK Broadband Co Ltd",
+    "score": null,
+    "risk": null,
+    "proxycheckType": "Residential",
+    "tcp_ms": 140,
+    "tls_ms": null,
+    "firstSeen": "2026-12-07T05:53:25.120Z",
+    "lastSeen": "2026-12-07T05:53:25.136Z",
+    "lastAlive": "2026-12-07T05:53:25.136Z",
+    "dead": false,
+    "deadCount": 0
   }
 ]
