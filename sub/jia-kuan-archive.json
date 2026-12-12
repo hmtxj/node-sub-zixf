@@ -16,11 +16,11 @@
     "tcp_ms": 18,
     "tls_ms": null,
     "firstSeen": "2026-11-21T18:41:23.525Z",
-    "lastSeen": "2026-12-11T13:23:31.468Z",
-    "lastAlive": "2026-12-11T13:23:31.468Z",
+    "lastSeen": "2026-12-12T09:07:31.388Z",
+    "lastAlive": "2026-12-12T09:07:31.388Z",
     "dead": false,
     "deadCount": 0,
-    "lastChecked": "2026-12-11T13:23:28.452Z"
+    "lastChecked": "2026-12-12T09:07:28.376Z"
   },
   {
     "key": "trojan|183.236.51.8|10819",
@@ -39,11 +39,11 @@
     "tcp_ms": 23,
     "tls_ms": null,
     "firstSeen": "2026-11-21T18:41:23.525Z",
-    "lastSeen": "2026-12-11T13:23:31.468Z",
-    "lastAlive": "2026-12-11T13:23:31.468Z",
+    "lastSeen": "2026-12-12T09:07:31.388Z",
+    "lastAlive": "2026-12-12T09:07:31.388Z",
     "dead": false,
     "deadCount": 0,
-    "lastChecked": "2026-12-11T13:23:28.452Z"
+    "lastChecked": "2026-12-12T09:07:28.376Z"
   },
   {
     "key": "vmess|36.133.78.37|50013",
@@ -62,11 +62,11 @@
     "tcp_ms": 16,
     "tls_ms": null,
     "firstSeen": "2026-11-21T18:41:23.525Z",
-    "lastSeen": "2026-12-11T13:23:31.468Z",
-    "lastAlive": "2026-12-11T13:23:31.468Z",
+    "lastSeen": "2026-12-12T09:07:31.388Z",
+    "lastAlive": "2026-12-12T09:07:31.388Z",
     "dead": false,
     "deadCount": 0,
-    "lastChecked": "2026-12-11T13:23:28.452Z"
+    "lastChecked": "2026-12-12T09:07:28.376Z"
   },
   {
     "key": "vmess|36.133.78.37|50017",
@@ -85,11 +85,11 @@
     "tcp_ms": 23,
     "tls_ms": null,
     "firstSeen": "2026-11-21T18:41:23.525Z",
-    "lastSeen": "2026-12-11T13:23:31.468Z",
-    "lastAlive": "2026-12-11T13:23:31.468Z",
+    "lastSeen": "2026-12-12T09:07:31.388Z",
+    "lastAlive": "2026-12-12T09:07:31.388Z",
     "dead": false,
     "deadCount": 0,
-    "lastChecked": "2026-12-11T13:23:28.452Z"
+    "lastChecked": "2026-12-12T09:07:28.376Z"
   },
   {
     "key": "vmess|112.132.215.108|50002",
@@ -105,11 +105,11 @@
     "score": null,
     "risk": null,
     "proxycheckType": "Residential",
-    "tcp_ms": 183,
+    "tcp_ms": 230,
     "tls_ms": null,
     "firstSeen": "2026-11-22T23:09:13.473Z",
-    "lastSeen": "2026-12-11T13:23:31.468Z",
-    "lastAlive": "2026-12-11T13:23:31.468Z",
+    "lastSeen": "2026-12-12T09:07:31.388Z",
+    "lastAlive": "2026-12-12T09:07:31.388Z",
     "dead": false,
     "deadCount": 0,
     "lastChecked": "2026-12-08T09:34:41.762Z"
@@ -128,11 +128,11 @@
     "score": null,
     "risk": null,
     "proxycheckType": "Residential",
-    "tcp_ms": 162,
-    "tls_ms": 369,
+    "tcp_ms": 183,
+    "tls_ms": 549,
     "firstSeen": "2026-11-25T01:52:12.273Z",
-    "lastSeen": "2026-12-11T13:23:31.468Z",
-    "lastAlive": "2026-12-11T13:23:31.468Z",
+    "lastSeen": "2026-12-12T09:07:31.388Z",
+    "lastAlive": "2026-12-12T09:07:31.388Z",
     "dead": false,
     "deadCount": 0,
     "lastChecked": "2026-11-28T00:59:32.766Z"
@@ -151,11 +151,11 @@
     "score": null,
     "risk": null,
     "proxycheckType": "Residential",
-    "tcp_ms": 152,
-    "tls_ms": 321,
+    "tcp_ms": 150,
+    "tls_ms": 329,
     "firstSeen": "2026-12-05T00:34:21.562Z",
-    "lastSeen": "2026-12-11T13:23:31.468Z",
-    "lastAlive": "2026-12-11T13:23:31.468Z",
+    "lastSeen": "2026-12-12T09:07:31.388Z",
+    "lastAlive": "2026-12-12T09:07:31.388Z",
     "dead": false,
     "deadCount": 0,
     "lastChecked": "2026-12-10T02:14:59.347Z"
@@ -177,11 +177,11 @@
     "tcp_ms": 17,
     "tls_ms": null,
     "firstSeen": "2026-11-21T18:41:23.525Z",
-    "lastSeen": "2026-12-11T13:23:31.468Z",
-    "lastAlive": "2026-12-11T13:23:31.468Z",
+    "lastSeen": "2026-12-12T09:07:31.388Z",
+    "lastAlive": "2026-12-12T09:07:31.388Z",
     "dead": false,
     "deadCount": 0,
-    "lastChecked": "2026-12-11T13:23:28.452Z"
+    "lastChecked": "2026-12-12T09:07:28.376Z"
   },
   {
     "key": "ss|211.178.105.134|6123",
@@ -200,11 +200,11 @@
     "tcp_ms": 182,
     "tls_ms": null,
     "firstSeen": "2026-11-21T18:41:23.525Z",
-    "lastSeen": "2026-12-11T13:23:31.468Z",
-    "lastAlive": "2026-12-11T13:23:31.468Z",
+    "lastSeen": "2026-12-12T09:07:31.388Z",
+    "lastAlive": "2026-12-12T09:07:31.388Z",
     "dead": false,
     "deadCount": 0,
-    "lastChecked": "2026-12-11T13:23:28.452Z"
+    "lastChecked": "2026-12-12T09:07:28.376Z"
   },
   {
     "key": "vless|112.169.175.199|31157",
@@ -223,11 +223,11 @@
     "tcp_ms": 21,
     "tls_ms": null,
     "firstSeen": "2026-11-21T18:41:23.525Z",
-    "lastSeen": "2026-12-11T13:23:31.468Z",
-    "lastAlive": "2026-12-11T13:23:31.468Z",
+    "lastSeen": "2026-12-12T09:07:31.388Z",
+    "lastAlive": "2026-12-12T09:07:31.388Z",
     "dead": false,
     "deadCount": 0,
-    "lastChecked": "2026-12-11T13:23:28.452Z"
+    "lastChecked": "2026-12-12T09:07:28.376Z"
   },
   {
     "key": "ss|115.161.136.145|10099",
@@ -243,11 +243,11 @@
     "score": null,
     "risk": null,
     "proxycheckType": "Residential",
-    "tcp_ms": 167,
+    "tcp_ms": 153,
     "tls_ms": null,
     "firstSeen": "2026-11-22T04:46:48.108Z",
-    "lastSeen": "2026-12-11T13:23:31.468Z",
-    "lastAlive": "2026-12-11T13:23:31.468Z",
+    "lastSeen": "2026-12-12T09:07:31.388Z",
+    "lastAlive": "2026-12-12T09:07:31.388Z",
     "dead": false,
     "deadCount": 0,
     "lastChecked": "2026-12-11T13:23:28.452Z"
@@ -266,11 +266,11 @@
     "score": null,
     "risk": null,
     "proxycheckType": "Residential",
-    "tcp_ms": 136,
+    "tcp_ms": 128,
     "tls_ms": null,
     "firstSeen": "2026-12-07T05:53:25.120Z",
-    "lastSeen": "2026-12-11T13:23:31.468Z",
-    "lastAlive": "2026-12-11T13:23:31.468Z",
+    "lastSeen": "2026-12-12T09:07:31.388Z",
+    "lastAlive": "2026-12-12T09:07:31.388Z",
     "dead": false,
     "deadCount": 0
   },
@@ -288,11 +288,11 @@
     "score": null,
     "risk": null,
     "proxycheckType": "Residential",
-    "tcp_ms": 124,
+    "tcp_ms": 123,
     "tls_ms": null,
     "firstSeen": "2026-12-10T21:53:26.798Z",
-    "lastSeen": "2026-12-11T13:23:31.468Z",
-    "lastAlive": "2026-12-11T13:23:31.468Z",
+    "lastSeen": "2026-12-12T09:07:31.388Z",
+    "lastAlive": "2026-12-12T09:07:31.388Z",
     "dead": false,
     "deadCount": 0
   }
